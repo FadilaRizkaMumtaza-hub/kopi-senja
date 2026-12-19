@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Agency - Start Bootstrap Theme</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <img src="assets/img/logos/Logo Kopi Senja.png" alt="Logo Kopi Senja" height="40"> Kopi Senja
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarResponsive">Menu</button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#layanan" id="layananMenu"
+             role="button" data-bs-toggle="dropdown" aria-expanded="false">Layanan</a>
+          <ul class="dropdown-menu" aria-labelledby="layananMenu">
+            <li><a class="dropdown-item" href="#pemesanan-acara">Pemesanan Acara</a></li>
+            <li><a class="dropdown-item" href="#pemesanan-online">Pemesanan Online</a></li>
+            <li><a class="dropdown-item" href="#sewa-stall">Sewa Stall Pernikahan</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Daftar Menu</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+        <!-- Masthead-->
+        <header class="masthead text-center text-white" id="home">
+  <div class="container d-flex align-items-center flex-column">
+    <h1 class="masthead-heading text-uppercase">Selamat Datang di Kopi Senja</h1>
+    <p class="masthead-subheading">Kopi hangat, suasana tenang, setiap hari.</p>
+    <a class="btn btn-primary btn-xl text-uppercase" href="#menu">Lihat Menu</a>
+  </div>
+</header>
+        <!-- Tentang Kami-->
+        <section class="page-section" id="tentang">
+  <div class="container">
+    <h2 class="text-center text-uppercase">Tentang Kami</h2>
+    <div class="row">
+      <div class="col-lg-4">
+        <h4>Dine-in</h4>
+        <p>Nikmati kopi di tempat dengan suasana yang nyaman.</p>
+        <h4>Takeaway</h4>
+        <p>Pesan kopi favoritmu untuk dibawa pulang.</p>
+        <h4>Jam Buka</h4>
+        <p>24 Jam</p>
+      </div>
+      <div class="col-lg-8">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31628.983950296028!2d110.39346812870079!3d-7.723536282417661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5e970cd4fa51%3A0xa527d07122b90c40!2sUniversitas%20Islam%20Indonesia!5e0!3m2!1sen!2sid!4v1797670993137!5m2!1sen!2sid"
+                width="100%" height="350"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+        <!-- Pemesanan Acara-->
+         <section class="page-section bg-light" id="pemesanan-acara">
+  <div class="container">
+    <h2 class="text-center text-uppercase">Pemesanan Acara</h2>
+    <form id="formAcara">
+      <div class="mb-3">
+        <label for="nama" class="form-label">Nama Lengkap</label>
+        <input class="form-control" type="text" id="nama" name="nama" required>
+      </div>
+      <div class="mb-3">
+        <label for="jenis_acara" class="form-label">Jenis Acara</label>
+        <select class="form-select" id="jenis_acara" name="jenis_acara" required>
+          <option value="">-- Pilih --</option>
+          <option>Catering Kopi</option>
+          <option>Sewa Tempat</option>
+          <option>Stall Pernikahan</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="tanggal_acara" class="form-label">Tanggal Acara</label>
+        <input class="form-control" type="date" id="tanggal_acara" name="tanggal_acara" required>
+      </div>
+      <div class="mb-3">
+        <label for="jumlah_tamu" class="form-label">Jumlah Tamu</label>
+        <input class="form-control" type="number" id="jumlah_tamu" name="jumlah_tamu" min="1" required>
+      </div>
+      <div class="mb-3">
+        <label for="whatsapp" class="form-label">Nomor WhatsApp</label>
+        <input class="form-control" type="tel" id="whatsapp" name="whatsapp" required>
+      </div>
+      <button class="btn btn-primary btn-xl" type="submit">Kirim Pemesanan</button>
+    </form>
+  </div>
+</section>
+        <!--Pemesanan Online-->
+        <section class="page-section bg-white" id="pemesanan-online">
+  <div class="container">
+    <h2 class="text-center text-uppercase">Pemesanan Online</h2>
+    <form id="formOnline">
+      <div class="mb-3">
+        <label for="nama_online" class="form-label">Nama Lengkap</label>
+        <input class="form-control" type="text" id="nama_online" name="nama" required>
+      </div>
+      <div class="mb-3">
+        <label for="pilihan_menu" class="form-label">Pilihan Menu</label>
+        <select class="form-select" id="pilihan_menu" name="pilihan_menu" required>
+          <option value="">-- Pilih Menu --</option>
+          <option>Kopi Susu Senja</option>
+          <option>Americano</option>
+          <option>Matcha Latte</option>
+          <option>Cappuccino</option>
+          <option>Es Teh Lemon</option>
+          <option>Croissant Butter</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="jumlah" class="form-label">Jumlah</label>
+        <input class="form-control" type="number" id="jumlah" name="jumlah" min="1" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label d-block">Metode Pengambilan</label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="metode_pengambilan" value="Ambil di Tempat" id="ambil" required>
+          <label class="form-check-label" for="ambil">Ambil di Tempat</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="metode_pengambilan" value="Diantar" id="antar">
+          <label class="form-check-label" for="antar">Diantar</label>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label for="whatsapp_online" class="form-label">Nomor WhatsApp</label>
+        <input class="form-control" type="tel" id="whatsapp_online" name="whatsapp" placeholder="Contoh: 0812345678" required>
+      </div>
+      <button class="btn btn-primary btn-xl" type="submit">Kirim Pesanan</button>
+    </form>
+  </div>
+</section>
+        <!-- Sewa Stall Pernikahan-->
+       <section class="page-section bg-light" id="sewa-stall">
+  <div class="container">
+    <h2 class="text-center text-uppercase">Sewa Stall Pernikahan</h2>
+    <div class="row justify-content-center">
+
+      <div class="col-md-5 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body d-flex flex-column text-center p-4">
+            <h4 class="card-title">Paket Silver</h4>
+            <p class="text-muted">Kapasitas 50 tamu</p>
+            <hr>
+            <ul class="list-check d-inline-block text-start mb-3">
+              <li>Meja dan kursi untuk 50 tamu</li>
+              <li>Dekorasi backdrop sederhana</li>
+              <li>Sound system dasar</li>
+              <li>Layanan kopi 2 varian</li>
+            </ul>
+            <p class="small fst-italic text-muted">Keterangan: harga sudah termasuk pemakaian stall selama 4 jam.</p>
+            <p class="fs-4 fw-bold mt-auto mb-3">Rp1.500.000</p>
+            <a class="btn btn-success" href="https://wa.me/62XXXXXXXXXXXX" target="_blank">Hubungi via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-5 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body d-flex flex-column text-center p-4">
+            <h4 class="card-title">Paket Gold</h4>
+            <p class="text-muted">Kapasitas 100 tamu</p>
+            <hr>
+            <ul class="list-check d-inline-block text-start mb-3">
+              <li>Meja dan kursi untuk 100 tamu</li>
+              <li>Dekorasi backdrop premium dengan pencahayaan</li>
+              <li>Sound system dan mikrofon</li>
+              <li>Layanan kopi 4 varian dengan barista</li>
+            </ul>
+            <p class="small fst-italic text-muted">Keterangan: harga sudah termasuk pemakaian stall selama 6 jam.</p>
+            <p class="fs-4 fw-bold mt-auto mb-3">Rp2.500.000</p>
+            <a class="btn btn-success" href="https://wa.me/62XXXXXXXXXXXX" target="_blank">Hubungi via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+        <!-- Daftar Menu-->
+        <section class="page-section" id="menu">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-heading text-uppercase">Daftar Menu</h2>
+      <h3 class="section-subheading text-muted">Klik menu untuk melihat deskripsi</h3>
+    </div>
+
+    <div class="row">
+      <!-- Menu 1 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal1" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Kopi%20Susu%20Senja.jpg"
+                 alt="Kopi Susu Senja" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Kopi Susu Senja</h5>
+            <p class="card-text fw-bold">Rp22.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal1" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu 2 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal2" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Americano.jpg"
+                 alt="Americano" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Americano</h5>
+            <p class="card-text fw-bold">Rp18.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal2" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu 3 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal3" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Matcha%20Latte.jpg"
+                 alt="Matcha Latte" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Matcha Latte</h5>
+            <p class="card-text fw-bold">Rp25.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal3" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu 4 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal4" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Cappuccino.jpg"
+                 alt="Cappuccino" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Cappuccino</h5>
+            <p class="card-text fw-bold">Rp20.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal4" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu 5 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal5" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Es%20Teh%20Lemon.jpg"
+                 alt="Es Teh Lemon" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Es Teh Lemon</h5>
+            <p class="card-text fw-bold">Rp12.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal5" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu 6 -->
+      <div class="col-lg-4 col-sm-6 mb-4">
+        <div class="card h-100 shadow-sm">
+          <a href="#menuModal6" data-bs-toggle="modal">
+            <img class="card-img-top" src="assets/img/menu/Croissant%20Butter.jpg"
+                 alt="Croissant Butter" style="height:220px; object-fit:cover;">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Croissant Butter</h5>
+            <p class="card-text fw-bold">Rp15.000</p>
+            <a class="btn btn-outline-primary btn-sm" href="#menuModal6" data-bs-toggle="modal">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPUP DETAIL MENU ============ -->
+
+<!-- Modal 1: Kopi Susu Senja -->
+<div class="modal fade" id="menuModal1" tabindex="-1" aria-labelledby="menuModal1Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal1Label">Kopi Susu Senja</h2>
+        <p class="fst-italic text-muted">Rp22.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Kopi%20Susu%20Senja.jpg" alt="Kopi Susu Senja">
+        <p>Espresso yang dicampur susu segar dan sirup gula aren, disajikan dengan es. Rasanya manis dan gurih, cocok untuk menemani sore hari.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2: Americano -->
+<div class="modal fade" id="menuModal2" tabindex="-1" aria-labelledby="menuModal2Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal2Label">Americano</h2>
+        <p class="fst-italic text-muted">Rp18.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Americano.jpg" alt="Americano">
+        <p>Espresso yang dilarutkan dengan air panas. Rasa kopinya kuat namun tetap ringan, pilihan tepat untuk kamu yang suka kopi hitam.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3: Matcha Latte -->
+<div class="modal fade" id="menuModal3" tabindex="-1" aria-labelledby="menuModal3Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal3Label">Matcha Latte</h2>
+        <p class="fst-italic text-muted">Rp25.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Matcha%20Latte.jpg" alt="Matcha Latte">
+        <p>Bubuk matcha pilihan dipadukan dengan susu yang lembut. Rasa teh hijaunya segar dan tidak terlalu pahit.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 4: Cappuccino -->
+<div class="modal fade" id="menuModal4" tabindex="-1" aria-labelledby="menuModal4Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal4Label">Cappuccino</h2>
+        <p class="fst-italic text-muted">Rp20.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Cappuccino.jpg" alt="Cappuccino">
+        <p>Espresso dengan susu panas dan busa lembut di atasnya. Perpaduan kopi dan susu yang seimbang.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 5: Es Teh Lemon -->
+<div class="modal fade" id="menuModal5" tabindex="-1" aria-labelledby="menuModal5Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal5Label">Es Teh Lemon</h2>
+        <p class="fst-italic text-muted">Rp12.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Es%20Teh%20Lemon.jpg" alt="Es Teh Lemon">
+        <p>Teh segar dengan perasan lemon asli dan es batu. Menyegarkan dan cocok untuk siang yang panas.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 6: Croissant Butter -->
+<div class="modal fade" id="menuModal6" tabindex="-1" aria-labelledby="menuModal6Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center p-4 p-lg-5">
+        <h2 class="text-uppercase" id="menuModal6Label">Croissant Butter</h2>
+        <p class="fst-italic text-muted">Rp15.000</p>
+        <img class="img-fluid d-block mx-auto mb-4" src="assets/img/menu/Croissant%20Butter.jpg" alt="Croissant Butter">
+        <p>Croissant dengan lapisan renyah dan isian mentega yang lembut. Pas dinikmati bersama secangkir kopi.</p>
+        <button type="button" class="btn btn-primary btn-xl text-uppercase me-2" data-bs-dismiss="modal">Tutup</button>
+        <a class="btn btn-success btn-xl text-uppercase" href="#pemesanan-online" data-bs-dismiss="modal">Pesan</a>
+      </div>
+    </div>
+  </div>
+</div>
+        <!-- Footer-->
+       <footer class="footer text-center py-5">
+  <div class="container">
+    <h5 class="text-uppercase mb-4">Hubungi Kami</h5>
+    <div class="d-flex justify-content-center gap-5">
+
+      <a class="social-link" href="https://wa.me/62XXXXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <a class="social-link" href="https://instagram.com/[username]" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/>
+        </svg>
+        <span>Instagram</span>
+      </a>
+
+    </div>
+  </div>
+</footer>
+        <!-- Portfolio Modals-->
+        <!-- Portfolio item 1 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/1.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Threads
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Illustration
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 2 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/2.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Explore
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Graphic Design
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 3 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/3.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Finish
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Identity
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 4 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/4.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Lines
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Branding
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 5 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/5.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Southwest
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Website Design
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 6 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Project Name</h2>
+                                    <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/6.jpg" alt="..." />
+                                    <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae, nostrum, reiciendis facere nemo!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Window
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Photography
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- Pengiriman data formulir ke Google Sheets-->
+        <script src="js/script.js"></script>
+    </body>
+</html>
